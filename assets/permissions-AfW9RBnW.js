@@ -1,0 +1,1 @@
+var e={directory:`ثبت و بررسی کسب‌وکارها`,"directory.manage":`حذف، ویرایش گروهی و تبادل فایل`,"owner-links":`لینک ویرایش مالک`,content:`محتوا و تنظیمات`,publishing:`انتشار و سئو`,feedback:`پیام‌های کاربران و اعلان‌ها`,social:`شبکه‌های اجتماعی`,marketing:`کمپین‌های ایمیل`,activity:`سوابق تغییرات`,performance:`عملکرد سایت`};export{e as t};
