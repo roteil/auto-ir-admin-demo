@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 310">
+<defs>
+ <linearGradient id="ground" x2="1" y2=".3"><stop stop-color="#173858"/><stop offset=".6" stop-color="#071c35"/><stop offset="1" stop-color="#041329"/></linearGradient>
+ <linearGradient id="ring" x1=".2" x2=".85" y2="1"><stop stop-color="#a1deff"/><stop offset="1" stop-color="#345c91" stop-opacity=".02"/></linearGradient>
+ <linearGradient id="needle"><stop stop-color="#55b1ff"/><stop offset="1" stop-color="#e5fbff"/></linearGradient>
+</defs>
+<path fill="url(#ground)" d="M0 0h850v310H0z"/>
+<g transform="translate(225 225)" fill="none">
+ <circle r="220" stroke="url(#ring)" stroke-width="2" opacity=".45"/>
+ <circle r="202" stroke="url(#ring)" stroke-width="4" opacity=".2"/>
+ <circle r="178" stroke="#a8d6fc" stroke-width="18" stroke-dasharray="2 10" opacity=".5"/>
+ <circle r="171" stroke="#ddefff" stroke-width="29" stroke-dasharray="4 54" opacity=".7"/>
+ <circle r="149" stroke="url(#ring)" stroke-width="2"/>
+ <path stroke="#55beff" stroke-width="6" d="M-129 56A141 141 0 0 1 80-116" stroke-linecap="round"/>
+ <path stroke="#f57163" stroke-width="6" d="M97-102A141 141 0 0 1 139-26" stroke-linecap="round"/>
+ <path d="m-15-8 108-108L9 14z" fill="url(#needle)"/>
+ <circle r="25" stroke="#6192b9" stroke-width="4" fill="#0c2139"/>
+ <circle r="9" fill="#caecff"/>
+</g></svg>
