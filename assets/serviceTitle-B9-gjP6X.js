@@ -1,0 +1,1 @@
+function e(e,t,n=1/0){let r=t.trim().replace(/\s+/gu,` `),i=r?` — `+r:``,a=e+i;if([...a].length<=n)return a;let o=e.split(` / `),s=o.pop()+i;if(o.length){for(;o.length&&[...`… / `+o.at(-1)+` / `+s].length<=n;)s=o.pop()+` / `+s;s=`… / `+s}return[...s].length<=n?s:[...s].slice(0,n-1).join(``).trimEnd()+`…`}export{e as t};
